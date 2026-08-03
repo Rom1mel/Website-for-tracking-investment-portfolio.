@@ -8,3 +8,4 @@ trackingportfolio/portfolio/migrations__pycache__
 trackingportfolio/trackingportfolio/__pycache__
 trackingportfolio/db.sqlite3
 .idea
+.env
