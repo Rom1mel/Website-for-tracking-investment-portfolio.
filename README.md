@@ -49,7 +49,7 @@
 
 ### Работа с данными
 
-- SQLite / PostgreSQL
+- SQLite
 - внешние API финансовых данных
 - кеширование ответов внешних сервисов
 
@@ -81,18 +81,49 @@
 
 Требования: Python 3.12+ и Git.
 
-В командной строке выполните:
-- git clone https://github.com/Rom1mel/Website-for-tracking-investment-portfolio.git
-- cd Website-for-tracking-investment-portfolio/trackingportfolio
-- python -m venv .venv
-- Для windows: .venv\Scripts\activate
-- Для Linux/mucOS: source .venv/bin/activate
-- python -m pip install -r requirements.txt
-- python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
-- Создайте файл .env рядом с manage.py и в качестве значения DJANGO_SECRET_KEY укажите результат предыдущей команды
-- python manage.py migrate
-- python manage.py runserver
-- Сайт будет доступен по адресу http://127.0.0.1:8000/
+```bash
+git clone https://github.com/Rom1mel/investment-portfolio-tracker.git
+cd investment-portfolio-tracker/trackingportfolio
+
+python -m venv .venv
+```
+
+Активируйте виртуальное окружение:
+
+```bash
+# Windows
+.venv\Scripts\activate
+
+# Linux/macOS
+source .venv/bin/activate
+```
+
+Установите зависимости:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Сгенерируйте секретный ключ:
+
+```bash
+python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
+```
+
+Создайте рядом с `manage.py` файл `.env`:
+
+```env
+DJANGO_SECRET_KEY="вставьте-сгенерированный-ключ"
+```
+
+Запустите приложение:
+
+```bash
+python manage.py migrate
+python manage.py runserver
+```
+
+Сайт будет доступен по адресу `http://127.0.0.1:8000/`.
 
 ## Команда
 
@@ -100,6 +131,6 @@
 
 - **Мартынов Егор** — соавтор первоначальной идеи проекта; выполнил развёртывание приложения и настройку окружения для деплоя.
 
-- **Авчинников Андрей** — соавтор первоначальной идеи проекта;
+- **Авчинников Андрей** — соавтор первоначальной идеи проекта.
 
-- **Пономарёва Дарья** — соавтор первоначальной идеи проекта;
+- **Пономарёва Дарья** — соавтор первоначальной идеи проекта.
